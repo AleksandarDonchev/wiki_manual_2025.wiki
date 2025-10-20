@@ -5,6 +5,8 @@
 1.1 [Create a table](#Create-a-table)<br>
 1.2 [Create link and e-mail link](#Create-link-and-e-mail-link)<br>
 
+2. [Image](#image)
+
 # Tasks
 ## Create a table
 The purpose of this task is to demonstrate how to create a table in GitHub wiki.
