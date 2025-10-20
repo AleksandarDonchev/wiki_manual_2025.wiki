@@ -25,4 +25,4 @@ To complete this task follow the steps:
 [E-mail](mailto:test@test.com)
 
 # Image
-
+![image](https://github.com/AleksandarDonchev/wiki_manual_2025/blob/main/picture.jpg)
