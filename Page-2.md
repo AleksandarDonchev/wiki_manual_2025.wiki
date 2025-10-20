@@ -3,7 +3,7 @@
 
 1. [Tasks](#Tasks)<br>
 1.1 [Create a table](#Create-a-table)<br>
-1.2[Create link and e-mail link](#Create-link-and-e-mail-link)<br>
+1.2 [Create link and e-mail link](#Create-link-and-e-mail-link)<br>
 
 # Tasks
 ## Create a table
@@ -23,3 +23,6 @@ To complete this task follow the steps:
 
 [Department CST](https://kst.tugab.bg)<br>
 [E-mail](mailto:test@test.com)
+
+# Image
+
