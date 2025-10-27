@@ -47,4 +47,6 @@ _This text is italic_
 
 <ins>This text is underlined. </ins>
 
-<ins>**_This text is bold, italic and underline _**</ins>
+<ins>***This text is bold, italic and underline***</ins>
+
+this text consist of **bold**, _italic_ and <ins>underline</ins>
