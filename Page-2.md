@@ -2,7 +2,7 @@
 ## Table of contents
 
 1. [Tasks](#tasks)<br>
-1.1 [Create a table](#treate-a-table)<br>
+1.1 [Create a table](#create-a-table)<br>
 1.2 [Create link and e-mail link](#create-link-and-e-mail-link)<br>
 
 2. [Image](#image)
