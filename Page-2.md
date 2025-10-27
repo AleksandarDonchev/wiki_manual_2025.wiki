@@ -33,9 +33,9 @@ To complete this task follow the steps:
 [text.txt](https://github.com/AleksandarDonchev/wiki_manual_2025/blob/main/text.txt)
 
 # Youtube Video
-<div>
+<div align="right">
    <a href-"https://youtu.be/dQw4w9WgXcQ">
-<img src"https://www.youtube.com/s/desktop/a192c735/img/favicon_144x144.png">
+<img src="https://i.ytimg.com/vi/dQw4w9WgXcQ/maxresdefault.jpg">
 </a>
 
 
