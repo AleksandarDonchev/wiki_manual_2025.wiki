@@ -40,6 +40,7 @@ To complete this task follow the steps:
 </div>
 
 #Bold,Italic,Underline
+
 **This text is bold**
 
 _This text is italic_
