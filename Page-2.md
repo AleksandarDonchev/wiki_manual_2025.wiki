@@ -46,3 +46,5 @@ To complete this task follow the steps:
 _This text is italic_
 
 <ins>This text is underlined. </ins>
+
+<ins>**_This text is bold, italic and underline _**</ins>
