@@ -37,6 +37,11 @@ To complete this task follow the steps:
    <a href-"https://youtu.be/dQw4w9WgXcQ">
 <img src="https://i.ytimg.com/vi/dQw4w9WgXcQ/maxresdefault.jpg">
 </a>
-
-
 </div>
+
+#Bold,Italic,Underline
+**This text is bold**
+
+_This text is italic_
+
+<ins>This text is underlined. </ins>
